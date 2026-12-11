@@ -10,6 +10,15 @@
   },
   "jobs": [
     {
+      "id": "4488243590",
+      "title": "Product Manager - Autonomy",
+      "company": "Helsing",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://de.linkedin.com/jobs/view/product-manager-autonomy-at-helsing-4488243590?position=10&pageNum=0&refId=eGL0EgscK4%2BZbUHI%2F7lrBQ%3D%3D&trackingId=nTkZLLTEb1FhWqoGPJ1nnA%3D%3D",
+      "match": "Pending",
+      "status": "New"
+    },
+    {
       "id": "4500004649",
       "title": "Senior Product Manager",
       "company": "NeuVerge-Tron GmbH",
@@ -2423,5 +2432,5 @@
     }
   ],
   "pipeline": [],
-  "last_synced": "2026-12-09T23:09:18.946329Z"
+  "last_synced": "2026-12-11T01:12:53.361860Z"
 }
