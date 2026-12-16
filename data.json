@@ -10,6 +10,15 @@
   },
   "jobs": [
     {
+      "id": "4475815597",
+      "title": "Product Manager - Carbon Management (m/f/x)",
+      "company": "osapiens",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://de.linkedin.com/jobs/view/product-manager-carbon-management-m-f-x-at-osapiens-4475815597?position=10&pageNum=0&refId=oEwpQD3fEI721MNJn2sIyQ%3D%3D&trackingId=m79pjzVmUk4CLKTsBwK0%2BA%3D%3D",
+      "match": "Pending",
+      "status": "New"
+    },
+    {
       "id": "4501977525",
       "title": "(Senior) Product Manager - AI Platform (m/w/d)",
       "company": "Schwarz Corporate Solutions",
@@ -2477,5 +2486,5 @@
     }
   ],
   "pipeline": [],
-  "last_synced": "2026-12-15T04:37:10.975769Z"
+  "last_synced": "2026-12-16T03:30:57.641293Z"
 }
