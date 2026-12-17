@@ -10,6 +10,15 @@
   },
   "jobs": [
     {
+      "id": "4501188385",
+      "title": "Product Manager Sustainability | Carbmee",
+      "company": "carbmee",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://de.linkedin.com/jobs/view/product-manager-sustainability-carbmee-at-carbmee-4501188385?position=7&pageNum=0&refId=zr9WxBdFbfcavx9V4sCnng%3D%3D&trackingId=feUdlcQXEi8ipHIheRBYDw%3D%3D",
+      "match": "Pending",
+      "status": "New"
+    },
+    {
       "id": "4402114353",
       "title": "Product Manager - DATA and AI Cloud - STACKIT (m/w/d)",
       "company": "Schwarz Digits",
@@ -2495,5 +2504,5 @@
     }
   ],
   "pipeline": [],
-  "last_synced": "2026-12-16T18:41:54.732531Z"
+  "last_synced": "2026-12-17T14:55:19.905185Z"
 }
