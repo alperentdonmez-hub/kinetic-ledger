@@ -10,6 +10,24 @@
   },
   "jobs": [
     {
+      "id": "4502007669",
+      "title": "Product Manager Polymer Solutions (m/f/d)",
+      "company": "EOS",
+      "location": "Krailling, Bavaria, Germany",
+      "url": "https://de.linkedin.com/jobs/view/product-manager-polymer-solutions-m-f-d-at-eos-4502007669?position=9&pageNum=0&refId=M9c66XjVE7UwdMlOzxh1tw%3D%3D&trackingId=rBy6N4sj1S2wIY9ERgvVEA%3D%3D",
+      "match": "Pending",
+      "status": "New"
+    },
+    {
+      "id": "4503929050",
+      "title": "Produktmanager (m/w/d) Apotheken-Kundensysteme - 100% Homeoffice m\u00f6glich",
+      "company": "NOVENTI Health SE",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://de.linkedin.com/jobs/view/produktmanager-m-w-d-apotheken-kundensysteme-100%25-homeoffice-m%C3%B6glich-at-noventi-health-se-4503929050?position=5&pageNum=0&refId=M9c66XjVE7UwdMlOzxh1tw%3D%3D&trackingId=mMUey4NGsFZb7TzaCiET8g%3D%3D",
+      "match": "Pending",
+      "status": "New"
+    },
+    {
       "id": "4501188385",
       "title": "Product Manager Sustainability | Carbmee",
       "company": "carbmee",
@@ -2504,5 +2522,5 @@
     }
   ],
   "pipeline": [],
-  "last_synced": "2026-12-19T13:54:23.941233Z"
+  "last_synced": "2026-12-20T14:08:37.639509Z"
 }
