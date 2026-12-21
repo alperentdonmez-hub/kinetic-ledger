@@ -10,6 +10,24 @@
   },
   "jobs": [
     {
+      "id": "4491172983",
+      "title": "Senior Software Product Manager \u2013 Embedded Platforms & Firmware (f/m/d)",
+      "company": "NXP Semiconductors",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://de.linkedin.com/jobs/view/senior-software-product-manager-%E2%80%93-embedded-platforms-firmware-f-m-d-at-nxp-semiconductors-4491172983?position=7&pageNum=0&refId=B1Qk4CGWnc25SvO29wCI7A%3D%3D&trackingId=sdFiqXu5juYBHT9bJb2t0g%3D%3D",
+      "match": "Pending",
+      "status": "New"
+    },
+    {
+      "id": "4504834102",
+      "title": "Senior Product Manager- Energy Trading (m/f/d)",
+      "company": "enmacc",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://de.linkedin.com/jobs/view/senior-product-manager-energy-trading-m-f-d-at-enmacc-4504834102?position=3&pageNum=0&refId=B1Qk4CGWnc25SvO29wCI7A%3D%3D&trackingId=3MEZsYHjX4evPDtmdxlmSg%3D%3D",
+      "match": "Pending",
+      "status": "New"
+    },
+    {
       "id": "4502007669",
       "title": "Product Manager Polymer Solutions (m/f/d)",
       "company": "EOS",
@@ -2522,5 +2540,5 @@
     }
   ],
   "pipeline": [],
-  "last_synced": "2026-12-20T14:08:37.639509Z"
+  "last_synced": "2026-12-21T17:39:30.396627Z"
 }
